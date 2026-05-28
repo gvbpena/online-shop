@@ -1,0 +1,18 @@
+{
+  "categories": [
+    { "id": "all", "label": "All" },
+    { "id": "tops", "label": "Tops" },
+    { "id": "bottoms", "label": "Bottoms" },
+    { "id": "outerwear", "label": "Outerwear" },
+    { "id": "accessories", "label": "Accessories" }
+  ],
+  "filterColors": ["Black", "White", "Gray", "Navy", "Blue", "Olive", "Gold"],
+  "priceRanges": [
+    { "id": "under50", "label": "Under $50", "min": 0, "max": 49 },
+    { "id": "50-100", "label": "$50 – $100", "min": 50, "max": 100 },
+    { "id": "over100", "label": "Over $100", "min": 101, "max": null }
+  ],
+  "defaultSizes": ["US S", "US M", "US L", "US XL"],
+  "oneSize": ["One Size"],
+  "sizeOrder": ["US S", "US M", "US L", "US XL", "US XXL", "One Size"]
+}

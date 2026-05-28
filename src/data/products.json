@@ -1,0 +1,592 @@
+[
+  {
+    "id": "vault-hoodie-black",
+    "name": "VAULT Oversized Hoodie",
+    "description": "Heavyweight 480gsm fleece with puff-print logo on chest and back. Drop-shoulder fit. Built for the block.",
+    "price": 89,
+    "originalPrice": 110,
+    "category": "tops",
+    "color": "Black",
+    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=800&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=1200&q=80",
+      "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=1200&q=80"
+    ],
+    "badge": "Heat",
+    "rating": 4.9,
+    "reviews": 512,
+    "sizes": [
+      "US S",
+      "US M",
+      "US L",
+      "US XL",
+      "US XXL"
+    ]
+  },
+  {
+    "id": "mic-drop-tee",
+    "name": "Mic Drop Graphic Tee",
+    "description": "Premium cotton jersey with vintage wash. Oversized box fit with distressed album-art print.",
+    "price": 48,
+    "category": "tops",
+    "color": "White",
+    "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=800&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=800&q=80",
+      "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=1200&q=80",
+      "https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?w=1200&q=80"
+    ],
+    "rating": 4.7,
+    "reviews": 284,
+    "originalPrice": 99,
+    "badge": "New Drop",
+    "sizes": [
+      "US S",
+      "US M",
+      "US L",
+      "US XL"
+    ]
+  },
+  {
+    "id": "essential-tee-black",
+    "name": "Essential Heavyweight Tee",
+    "description": "220gsm cotton with reinforced neckline. The everyday blank that holds its shape wash after wash.",
+    "price": 32,
+    "category": "tops",
+    "color": "Black",
+    "image": "https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?w=800&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?w=1200&q=80",
+      "https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=1200&q=80"
+    ],
+    "rating": 4.6,
+    "reviews": 891,
+    "sizes": [
+      "US S",
+      "US M",
+      "US L",
+      "US XL",
+      "US XXL"
+    ]
+  },
+  {
+    "id": "zip-hoodie-gray",
+    "name": "Full-Zip Tech Hoodie",
+    "description": "French terry with matte zippers and hidden phone pocket. Layer up or wear solo — versatile heat.",
+    "price": 72,
+    "category": "tops",
+    "color": "Gray",
+    "image": "https://images.unsplash.com/photo-1509941945599-5c97432beed3?w=800&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1509941945599-5c97432beed3?w=1200&q=80",
+      "https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=1200&q=80"
+    ],
+    "rating": 4.8,
+    "reviews": 156,
+    "sizes": [
+      "US M",
+      "US L",
+      "US XL",
+      "US XXL"
+    ]
+  },
+  {
+    "id": "long-sleeve-thermal",
+    "name": "Waffle Thermal Long Sleeve",
+    "description": "Textured waffle knit with ribbed cuffs. Perfect base layer or standalone street fit.",
+    "price": 48,
+    "category": "tops",
+    "color": "Navy",
+    "image": "https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?w=800&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?w=1200&q=80",
+      "https://images.unsplash.com/photo-1509941945599-5c97432beed3?w=1200&q=80"
+    ],
+    "rating": 4.5,
+    "reviews": 203,
+    "sizes": [
+      "US S",
+      "US M",
+      "US L",
+      "US XL"
+    ]
+  },
+  {
+    "id": "vintage-polo",
+    "name": "Vintage Knit Polo",
+    "description": "Soft cotton pique with contrast collar tips. Old-money energy, street-level price.",
+    "price": 58,
+    "originalPrice": 72,
+    "category": "tops",
+    "color": "Olive",
+    "image": "https://images.unsplash.com/photo-1596755094514-f87e3407b2c1?w=800&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1596755094514-f87e3407b2c1?w=1200&q=80",
+      "https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?w=1200&q=80"
+    ],
+    "badge": "Sale",
+    "rating": 4.4,
+    "reviews": 118,
+    "sizes": [
+      "US S",
+      "US M",
+      "US L",
+      "US XL"
+    ]
+  },
+  {
+    "id": "flannel-shirt",
+    "name": "Plaid Flannel Overshirt",
+    "description": "Brushed cotton blend in washed plaid. Button-down with chest pockets — fall uniform.",
+    "price": 64,
+    "category": "tops",
+    "color": "Blue",
+    "image": "https://images.unsplash.com/photo-1594938298603-c8148c4dae35?w=800&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1594938298603-c8148c4dae35?w=1200&q=80",
+      "https://images.unsplash.com/photo-1596755094514-f87e3407b2c1?w=1200&q=80"
+    ],
+    "rating": 4.7,
+    "reviews": 267,
+    "sizes": [
+      "US S",
+      "US M",
+      "US L",
+      "US XL",
+      "US XXL"
+    ]
+  },
+  {
+    "id": "muscle-tank",
+    "name": "Raw Edge Muscle Tank",
+    "description": "Sleeveless with dropped armholes and raw hem. Gym-to-street staple for summer sets.",
+    "price": 28,
+    "category": "tops",
+    "color": "White",
+    "image": "https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=800&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=1200&q=80",
+      "https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?w=1200&q=80"
+    ],
+    "rating": 4.3,
+    "reviews": 94,
+    "sizes": [
+      "US S",
+      "US M",
+      "US L",
+      "US XL"
+    ]
+  },
+  {
+    "id": "cargo-pants",
+    "name": "Tactical Cargo Pants",
+    "description": "Relaxed taper with multi-pocket utility design. Ripstop blend — street-ready, studio-approved.",
+    "price": 78,
+    "category": "bottoms",
+    "color": "Olive",
+    "image": "https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?w=800&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?w=1200&q=80",
+      "https://images.unsplash.com/photo-1594938298603-c8148c4dae35?w=1200&q=80"
+    ],
+    "rating": 4.8,
+    "reviews": 198,
+    "sizes": [
+      "US S",
+      "US M",
+      "US L",
+      "US XL"
+    ]
+  },
+  {
+    "id": "baggy-jeans",
+    "name": "Wide-Leg Baggy Jeans",
+    "description": "Y2K-inspired silhouette with raw hem. Mid-rise, stacked fit — the look that runs the timeline.",
+    "price": 92,
+    "originalPrice": 115,
+    "category": "bottoms",
+    "color": "Blue",
+    "image": "https://images.unsplash.com/photo-1542272604-787c3835535d?w=800&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1542272604-787c3835535d?w=1200&q=80",
+      "https://images.unsplash.com/photo-1541099649105-f69ad21f3246?w=1200&q=80"
+    ],
+    "badge": "Sale",
+    "rating": 4.6,
+    "reviews": 341,
+    "sizes": [
+      "US S",
+      "US M",
+      "US XXL"
+    ]
+  },
+  {
+    "id": "joggers-black",
+    "name": "Tapered Fleece Joggers",
+    "description": "Heavy fleece with elastic cuffs and drawcord waist. Lounge luxury with zip pockets.",
+    "price": 68,
+    "category": "bottoms",
+    "color": "Black",
+    "image": "https://images.unsplash.com/photo-1552902865-b72c031ac5ea?w=800&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1552902865-b72c031ac5ea?w=1200&q=80",
+      "https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?w=1200&q=80"
+    ],
+    "badge": "Popular",
+    "rating": 4.7,
+    "reviews": 422,
+    "sizes": [
+      "US S",
+      "US M",
+      "US L",
+      "US XL",
+      "US XXL"
+    ]
+  },
+  {
+    "id": "denim-shorts",
+    "name": "Distressed Denim Shorts",
+    "description": "Mid-thigh cut with frayed hem and light wash. Summer uniform for the city.",
+    "price": 52,
+    "category": "bottoms",
+    "color": "Blue",
+    "image": "https://images.unsplash.com/photo-1591195853828-11db59a814f0?w=800&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1591195853828-11db59a814f0?w=1200&q=80",
+      "https://images.unsplash.com/photo-1542272604-787c3835535d?w=1200&q=80"
+    ],
+    "rating": 4.5,
+    "reviews": 187,
+    "sizes": [
+      "US S",
+      "US M",
+      "US L",
+      "US XL"
+    ]
+  },
+  {
+    "id": "track-pants",
+    "name": "Side-Stripe Track Pants",
+    "description": "Poly blend with contrast racing stripes. Relaxed fit — from studio sessions to late runs.",
+    "price": 74,
+    "category": "bottoms",
+    "color": "Navy",
+    "image": "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?w=800&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?w=1200&q=80",
+      "https://images.unsplash.com/photo-1552902865-b72c031ac5ea?w=1200&q=80"
+    ],
+    "rating": 4.6,
+    "reviews": 256,
+    "sizes": [
+      "US M",
+      "US L",
+      "US XL",
+      "US XXL"
+    ]
+  },
+  {
+    "id": "carpenter-pants",
+    "name": "Canvas Carpenter Pants",
+    "description": "Workwear-inspired with hammer loop and utility pockets. Durable canvas that breaks in right.",
+    "price": 86,
+    "category": "bottoms",
+    "color": "Olive",
+    "image": "https://images.unsplash.com/photo-1541099649105-f69ad21f3246?w=800&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1541099649105-f69ad21f3246?w=1200&q=80",
+      "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?w=1200&q=80"
+    ],
+    "rating": 4.8,
+    "reviews": 143,
+    "sizes": [
+      "US S",
+      "US M",
+      "US L",
+      "US XL"
+    ]
+  },
+  {
+    "id": "parachute-pants",
+    "name": "Nylon Parachute Pants",
+    "description": "Lightweight crinkle nylon with toggle cuffs. 90s revival silhouette — movement-friendly fit.",
+    "price": 79,
+    "originalPrice": 98,
+    "category": "bottoms",
+    "color": "Black",
+    "image": "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=800&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=1200&q=80",
+      "https://images.unsplash.com/photo-1541099649105-f69ad21f3246?w=1200&q=80"
+    ],
+    "badge": "New Drop",
+    "rating": 4.4,
+    "reviews": 89,
+    "sizes": [
+      "US S",
+      "US M",
+      "US L",
+      "US XL"
+    ]
+  },
+  {
+    "id": "puffer-jacket",
+    "name": "Chrome Puffer Jacket",
+    "description": "High-shine nylon shell with 700-fill insulation. Stand collar, zip-off hood. Night moves only.",
+    "price": 165,
+    "category": "outerwear",
+    "color": "Black",
+    "image": "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=800&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=1200&q=80",
+      "https://images.unsplash.com/photo-1544022613-e87ca75a784a?w=1200&q=80"
+    ],
+    "badge": "Limited",
+    "rating": 4.9,
+    "reviews": 167,
+    "sizes": [
+      "US M",
+      "US L",
+      "US XL",
+      "US XXL"
+    ]
+  },
+  {
+    "id": "varsity-jacket",
+    "name": "Block Varsity Jacket",
+    "description": "Wool body with genuine leather sleeves. Chenille patches, satin lining. Old school, new rules.",
+    "price": 198,
+    "category": "outerwear",
+    "color": "Navy",
+    "image": "https://images.unsplash.com/photo-1544022613-e87ca75a784a?w=800&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1544022613-e87ca75a784a?w=1200&q=80",
+      "https://images.unsplash.com/photo-1594938298603-c8148c4dae35?w=1200&q=80"
+    ],
+    "rating": 4.8,
+    "reviews": 223,
+    "sizes": [
+      "US S",
+      "US M",
+      "US L",
+      "US XL",
+      "US XXL"
+    ]
+  },
+  {
+    "id": "bomber-jacket",
+    "name": "Satin Bomber Jacket",
+    "description": "Classic MA-1 silhouette in lustrous satin. Ribbed trims, utility sleeve pocket. Icon status.",
+    "price": 128,
+    "category": "outerwear",
+    "color": "Olive",
+    "image": "https://images.unsplash.com/photo-1551028711-00167b16eac5?w=800&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1551028711-00167b16eac5?w=1200&q=80",
+      "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=1200&q=80"
+    ],
+    "rating": 4.7,
+    "reviews": 312,
+    "sizes": [
+      "US S",
+      "US M",
+      "US L",
+      "US XL"
+    ]
+  },
+  {
+    "id": "windbreaker-cyan",
+    "name": "Colorblock Windbreaker",
+    "description": "Lightweight ripstop with packable hood. Water-resistant finish — rain or shine.",
+    "price": 95,
+    "category": "outerwear",
+    "color": "Blue",
+    "image": "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=800&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=1200&q=80",
+      "https://images.unsplash.com/photo-1551028711-00167b16eac5?w=1200&q=80"
+    ],
+    "badge": "Heat",
+    "rating": 4.6,
+    "reviews": 178,
+    "sizes": [
+      "US M",
+      "US L",
+      "US XL",
+      "US XXL"
+    ]
+  },
+  {
+    "id": "fleece-quarter-zip",
+    "name": "Polar Fleece Quarter-Zip",
+    "description": "Recycled fleece with contrast zip placket. Cozy layer that still looks sharp on camera.",
+    "price": 88,
+    "category": "outerwear",
+    "color": "Gray",
+    "image": "https://images.unsplash.com/photo-1544022613-e87ca75a784a?w=800&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1544022613-e87ca75a784a?w=1200&q=80",
+      "https://images.unsplash.com/photo-1509941945599-5c97432beed3?w=1200&q=80"
+    ],
+    "rating": 4.5,
+    "reviews": 201,
+    "sizes": [
+      "US S",
+      "US M",
+      "US L",
+      "US XL",
+      "US XXL"
+    ]
+  },
+  {
+    "id": "trench-coat",
+    "name": "Longline Trench Coat",
+    "description": "Water-repellent twill with belt and storm flap. Elevated outer layer for transitional weather.",
+    "price": 215,
+    "originalPrice": 260,
+    "category": "outerwear",
+    "color": "Black",
+    "image": "https://images.unsplash.com/photo-1539533018447-63fcce2678e3?w=800&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1539533018447-63fcce2678e3?w=1200&q=80",
+      "https://images.unsplash.com/photo-1551028711-00167b16eac5?w=1200&q=80"
+    ],
+    "badge": "Sale",
+    "rating": 4.8,
+    "reviews": 92,
+    "sizes": [
+      "US M",
+      "US L",
+      "US XL"
+    ]
+  },
+  {
+    "id": "leather-biker",
+    "name": "Faux Leather Biker Jacket",
+    "description": "Asymmetric zip with quilted shoulders. Matte vegan leather — edge without the weight.",
+    "price": 175,
+    "category": "outerwear",
+    "color": "Black",
+    "image": "https://images.unsplash.com/photo-1521223264855-aa3d1ee4e4b7?w=800&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1521223264855-aa3d1ee4e4b7?w=1200&q=80",
+      "https://images.unsplash.com/photo-1539533018447-63fcce2678e3?w=1200&q=80"
+    ],
+    "rating": 4.7,
+    "reviews": 134,
+    "sizes": [
+      "US S",
+      "US M",
+      "US L",
+      "US XL"
+    ]
+  },
+  {
+    "id": "gold-chain",
+    "name": "Cuban Link Chain 8mm",
+    "description": "18K gold-plated stainless steel. Tarnish-resistant clasp. Comes in velvet pouch — flex certified.",
+    "price": 54,
+    "category": "accessories",
+    "color": "Gold",
+    "image": "https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=800&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=1200&q=80",
+      "https://images.unsplash.com/photo-1588850561407-ed78c282e89b?w=1200&q=80"
+    ],
+    "badge": "Popular",
+    "rating": 4.7,
+    "reviews": 445
+  },
+  {
+    "id": "snapback-cap",
+    "name": "Embroidered Snapback",
+    "description": "Structured 6-panel with 3D puff embroidery. Flat brim, adjustable snap. Rep the set.",
+    "price": 38,
+    "category": "accessories",
+    "color": "Black",
+    "image": "https://images.unsplash.com/photo-1588850561407-ed78c282e89b?w=800&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1588850561407-ed78c282e89b?w=1200&q=80",
+      "https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?w=1200&q=80"
+    ],
+    "rating": 4.5,
+    "reviews": 312
+  },
+  {
+    "id": "beanie-cap",
+    "name": "Ribbed Knit Beanie",
+    "description": "Double-layer acrylic knit with woven label. Cuffed or slouch — your call.",
+    "price": 24,
+    "category": "accessories",
+    "color": "Black",
+    "image": "https://images.unsplash.com/photo-1576871337622-98d48d24ef27?w=800&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1576871337622-98d48d24ef27?w=1200&q=80",
+      "https://images.unsplash.com/photo-1588850561407-ed78c282e89b?w=1200&q=80"
+    ],
+    "rating": 4.6,
+    "reviews": 528
+  },
+  {
+    "id": "crossbody-bag",
+    "name": "Mini Crossbody Bag",
+    "description": "Nylon shell with adjustable strap and front zip. Fits phone, keys, and essentials.",
+    "price": 42,
+    "category": "accessories",
+    "color": "Black",
+    "image": "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=800&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=1200&q=80",
+      "https://images.unsplash.com/photo-1576871337622-98d48d24ef27?w=1200&q=80"
+    ],
+    "badge": "New Drop",
+    "rating": 4.4,
+    "reviews": 167
+  },
+  {
+    "id": "aviator-sunglasses",
+    "name": "Polarized Aviators",
+    "description": "Metal frame with UV400 lenses and soft pouch. Classic shape, modern tint.",
+    "price": 49,
+    "originalPrice": 65,
+    "category": "accessories",
+    "color": "Gold",
+    "image": "https://images.unsplash.com/photo-1572635196233-8f0f41b19355?w=800&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1572635196233-8f0f41b19355?w=1200&q=80",
+      "https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=1200&q=80"
+    ],
+    "rating": 4.5,
+    "reviews": 289
+  },
+  {
+    "id": "signet-ring",
+    "name": "Engraved Signet Ring",
+    "description": "Stainless steel with brushed face. Minimal engraving — stack or solo.",
+    "price": 35,
+    "category": "accessories",
+    "color": "Gold",
+    "image": "https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=800&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=1200&q=80",
+      "https://images.unsplash.com/photo-1572635196233-8f0f41b19355?w=1200&q=80"
+    ],
+    "rating": 4.3,
+    "reviews": 76
+  },
+  {
+    "id": "leather-belt",
+    "name": "Logo Buckle Leather Belt",
+    "description": "Full-grain leather with matte metal buckle. 1.5\" width — works with denim or cargos.",
+    "price": 46,
+    "category": "accessories",
+    "color": "Black",
+    "image": "https://images.unsplash.com/photo-1624222247344-550fb60583fd?w=800&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1624222247344-550fb60583fd?w=1200&q=80",
+      "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=1200&q=80"
+    ],
+    "rating": 4.6,
+    "reviews": 198
+  }
+]
